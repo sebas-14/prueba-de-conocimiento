@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzas</title>
+    <link rel="stylesheet" href="/src/stilos.css">
+</head>
+<body>
+    <h1>Pizza Menu</h1>
+
+   <h3>selecciona tu pizza</h3>
+
+<div class="pizzas">
+
+    <div class="pizza-card" onclick="seleccionarPizza(14000, 'Queso',this)">
+        <img src="/img/OIP.jpg">
+        <p>Queso <br> $14,000</p>
+    </div>
+
+    <div class="pizza-card" onclick="seleccionarPizza(16000, 'Jamón y queso',this)">
+        <img src="/img/iStock-1459715799.webp">
+        <p>Jamón y queso <br> $16,000</p>
+    </div>
+
+    <div class="pizza-card" onclick="seleccionarPizza(20000, 'Especial',this)">
+        <img src="/img/pizza-especial.jpg">
+        <p>Especial <br> $20,000</p>
+    </div>
+
+</div>
+
+    <h3>cantidad</h3>
+    <input type="number" name="cantidad" id="cantidad" min="1" value="1">
+
+    <h3>Ingredientes extras</h3>
+    <label><input type="checkbox" name="extra" value="2000">maiz ($2000)</label>
+    <label><input type="checkbox" name="extra" value="10000">queso extra ($10000)</label>
+    <label><input type="checkbox" name="extra" value="5000">tocineta ($5000)</label>
+    <label><input type="checkbox" name="extra" value="4000">champiñones ($4000)</label>
+
+    <button onclick="calcularTotal()">Calcular total</button>
+
+    <div id="resultado"></div>
+<script src="pizzas.js"></script>
+</body>
+</html>
